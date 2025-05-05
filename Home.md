@@ -1,3 +1,3 @@
-Welcome to the learn-github wiki!
+# 🎉 Seja Bem-vindo(a)!  
 
-Sejam bem-vindos ao meu repositório
+Olá! É um prazer tê-lo(a) aqui.  
